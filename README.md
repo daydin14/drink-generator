@@ -1,5 +1,13 @@
 # Dave's Drink Generator
 
+[![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=white)](https://reactjs.org/)
+[![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
+[![daisyUI](https://img.shields.io/badge/daisyUI-1ad1a5?style=for-the-badge&logo=daisyui&logoColor=white)](https://daisyui.com/)
+[![Font Awesome](https://img.shields.io/badge/Font_Awesome-339AF0?style=for-the-badge&logo=fontawesome&logoColor=white)](https://fontawesome.com/)
+[![TheCocktailDB API](https://img.shields.io/badge/TheCocktailDB-512BD4?style=for-the-badge&logo=api&logoColor=white)](https://www.thecocktaildb.com/api.php)
+
 Search cocktails, filter by what is in the cabinet, and pour a drink at random. Recipes come from [TheCocktailDB](https://www.thecocktaildb.com/api.php): name, photo, category, alcoholic or not, glass, ingredients with measures, and instructions.
 
 ## Features
@@ -33,16 +41,6 @@ cp .env.example .env
 ```
 
 `VITE_` variables are compiled into the static site. A premium key in a public GitHub Pages build would be visible to visitors, so leave the test key in place for the public deploy.
-
-## Scripts
-
-| Script | What it does |
-| --- | --- |
-| `npm run dev` | Start the Vite dev server |
-| `npm run build` | Typecheck, build `dist/`, and add `404.html` for client-side routes |
-| `npm run preview` | Serve the production build |
-| `npm run lint` | Run ESLint |
-| `npm test` | Run unit tests |
 
 ## GitHub Pages
 
